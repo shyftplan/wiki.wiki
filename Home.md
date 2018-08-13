@@ -1,3 +1,3 @@
 Welcome to the wiki wiki!
 
-![Test](/logo.png?raw=true)
+![alt text](https://raw.githubusercontent.com/shyftplan/wiki/master/logo.png)
